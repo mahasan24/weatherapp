@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="main_screen_title">Weather</string>
+    <string name="info_screen_title">Info</string>
+    <string name="search_hint">Enter city name</string>
+    <string name="search_button">Search</string>
+    <string name="temperature_label">Temperature</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind Speed</string>
+    <string name="feels_like_label">Feels Like</string>
+    <string name="loading_message">Loading weather data…</string>
+    <string name="error_message">Could not fetch weather. Please check city name or connection.</string>
+    <string name="info_description">WeatherApp lets you search for current weather conditions in any city around the world. Enter a city name and tap Search to get real-time data including temperature, humidity, wind speed, and a general weather description. Data is fetched from the OpenWeatherMap API.</string>
+    <string name="info_how_title">How it works</string>
+    <string name="info_how_description">The app uses Retrofit to make HTTP requests to the OpenWeatherMap API. The response is parsed into Kotlin data classes using Gson. A ViewModel manages the UI state and keeps data alive during screen rotation. The UI is built entirely with Jetpack Compose.</string>
+    <string name="degrees_celsius">°C</string>
+    <string name="percent_symbol">%%</string>
+    <string name="wind_unit">m/s</string>
+    <string name="nav_info">Info</string>
+    <string name="nav_back">Back</string>
+</resources>
